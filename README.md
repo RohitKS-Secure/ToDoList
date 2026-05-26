@@ -2,6 +2,16 @@
 
 A Windows desktop app that stays on screen until every task for today is **Done** or **Skipped**.
 
+## Clone & build
+
+```powershell
+git clone https://github.com/YOUR_USERNAME/ToDoList.git
+cd ToDoList
+.\install.ps1
+```
+
+Replace `YOUR_USERNAME` with your GitHub username after you publish the repo.
+
 ## Features
 
 - **Daily tasks** — define recurring tasks; they appear automatically each day
